@@ -38,7 +38,7 @@ body {
 }
 
 
-}
+
 
 /* === Títulos === */
 h1 {
@@ -99,4 +99,43 @@ article:hover {
     h1 {
         font-size: 2rem;
     }
+}
+/* === Botones de enlace === */
+.btn-suno {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.6rem 1.25rem;
+    background: var(--accent);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.btn-suno:hover {
+    background: var(--accent-soft);
+    transform: translateY(-1px);
+}
+
+.btn-disabled {
+    background: var(--border);
+    color: var(--text-muted);
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.btn-disabled:hover {
+    background: var(--border);
+    transform: none;
+}
+/* === Firma del autor === */
+.autor {
+    color: var(--accent-soft);
+    font-size: 0.95rem;
+    font-style: italic;
+    margin-top: -0.25rem;
+    margin-bottom: 1.5rem;
+    letter-spacing: 0.02em;
 }
